@@ -19,9 +19,9 @@ Soy un Full Stack Developer con experiencia principalmente en el ecosistema Java
 
 ## 🎓 Educación
 
-- **Licenciatura en Sistemas Computacionales**, IEDEP — 2022–2024 (estudios finalizados; titulación pendiente)
+- **Licenciatura en Sistemas Computacionales**, IEDEP — 2022–2024 (estudios finalizados; titulación en proceso)
 - **Ingeniería en Inteligencia Artificial**, Hybridge — En curso (finalización prevista: 2028)
-- **Maestría en Inteligencia Artificial o Ciberseguridad** — Planeada (finalización prevista: 2027). Institución por decidir (posibles: Hybridge, UTEL)
+- **Maestría en Inteligencia Artificial o Ciberseguridad** — Planeada (finalización prevista: 2027).
 
 ## 🛠️ Tecnologías principales
 
