@@ -1,0 +1,6 @@
+# Ignore everything
+*
+
+# But do not ignore README.md and this .gitignore
+!README.md
+!.gitignore
