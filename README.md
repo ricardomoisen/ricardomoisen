@@ -45,6 +45,3 @@ Creo en el aprendizaje continuo; aplico IA en mi vida diaria y disfruto prototip
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ricardomoisen&show_icons=true&theme=default" alt="Ricardo's GitHub stats" />
-</p>
